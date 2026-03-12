@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Roboto;
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    padding: 100px 150px;
+}
+
+.hero-section {
+    background-color: #1f2937;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 150px;
+    align-items: center;
+    background-color: #1f2937;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+.nav-links {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+/* Heading Container Styles */
+.heading-container {
+    display: flex;
+    Justify-content: space-between;
+    align-items: stretch;
+    gap: 20px;
+}
+
+.heading-text {
+    max-width: 50%;
+}
+
+h1 {
+    margin: 0 0 10px 0;
+    padding: 0;
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+}
+
+p {
+    color: #e5e7eb;
+    font-size: 18px;
+    margin: 0 0 10px 0;
+}
+
+span {
+    color: lightblue;
+}
+
+.sign-up-btn {
+    padding: 10px 40px;
+    background-color: #3882f6;
+    border: none;
+    color: white;
+    font-size: 20px;
+    border-radius: 8px;
+}
+
+.heading-img {
+    max-width: 50%;
+    height: auto;
+    align-self: center;
+}
+
+/* Random Info Section Styles */
