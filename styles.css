@@ -131,4 +131,27 @@ h2 {
 }
 
 /* Quote Section Styles */
+.quote-section {
+    background-color: #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.quote {
+    font-style: italic;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    max-width: 500px;
+}
+
+.reference {
+    align-self: flex-end;
+    color: #1f2937;
+    font-weight: 700;
+}
+
+/* Contact Section Styles */
+
 
