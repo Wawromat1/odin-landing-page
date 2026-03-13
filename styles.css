@@ -153,5 +153,33 @@ h2 {
 }
 
 /* Contact Section Styles */
+.contact-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    padding: 40px 100px;
+    background-color: #3882f6;
+    border-radius: 10px;
+}
 
+.left {
+    max-width: 50%;
+}
+
+.contact-heading {
+    color: #f9faf8;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.contact-container .contact-btn {
+    border: 2px solid white;
+    max-width: 40%;
+}
