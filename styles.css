@@ -56,6 +56,7 @@ a {
     Justify-content: space-between;
     align-items: center;
     gap: 20px;
+    max-width: 1200px;
 }
 
 .heading-text {
