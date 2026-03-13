@@ -18,11 +18,13 @@ section {
 .hero-section {
     background-color: #1f2937;
     color: white;
+    display: flex;
+    justify-content: center;
 }
 
 nav {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     padding: 10px 150px;
     align-items: center;
     background-color: #1f2937;
@@ -130,6 +132,7 @@ h2 {
 .card-img {
     max-width: 100%;
     height: auto;
+    margin-bottom: 20px;
 }
 
 .card p {
