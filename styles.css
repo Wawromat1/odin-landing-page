@@ -52,12 +52,12 @@ a {
 .heading-container {
     display: flex;
     Justify-content: space-between;
-    align-items: stretch;
+    align-items: center;
     gap: 20px;
 }
 
 .heading-text {
-    max-width: 50%;
+    max-width: 40%;
 }
 
 h1 {
