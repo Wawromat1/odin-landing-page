@@ -8,7 +8,7 @@ I didnt know about this page should be, so i just set it to something i realy li
 
 Enough about why, lets talk about the how!
 
-I coded this page using what i learned in the first lessons of The Odin Project. I refuse to use AI or any type of code that i didnt write my self, at least for now, because im here to learn the basics and not overcomplicate things. I know that AI can be a powerfull tool but i need to treat it like a tool afterall so i dont get replaceable. I tried to make it a tiny bit responsive afterall so it doesnt break immidiately after ajusting the device-width for the tiniest bit but it wasnt my main focus. as for now, i unfortunately dont have any pictures on this VM that i can use but i think about comming back in the future and change that. 
+I coded this page using what i learned in the first lessons of The Odin Project. I refuse to use AI or any type of code that i didnt write my self, at least for now, because im here to learn the basics and not overcomplicate things. I know that AI can be a powerfull tool but i need to treat it like a tool afterall so i dont get replaceable. I tried to make it a tiny bit responsive afterall so it doesnt break immidiately after ajusting the device-width for the tyniest bit but it wasnt my main focus. 
 
 In conclusion, i have gained a good understanding of what i know, or more than less what i dont know, from this project and it was actually fun to build, so i value this as a success.
 
